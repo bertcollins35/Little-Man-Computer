@@ -1,0 +1,87 @@
+Program1:
+
+     LDA four
+     ADD five
+     OUT 
+     HLT 
+four DAT 3
+five DAT 12
+
+Program2: 
+
+ zero LDA five
+      SUB six
+      OUT 
+      BRA zero
+      HLT
+ five DAT 70
+ six  DAT 80
+
+ Program3: 
+
+     LDA five
+one  OUT 
+     SUB six
+     BRP one
+     HLT
+five DAT 10
+six  DAT 1
+
+Program4: 
+
+       LDA nine
+       SUB ten
+       BRZ six
+       LDA twelve
+       OUT 
+       000
+   six LDA eleven
+       OUT 
+       HLT
+  nine DAT 13
+   ten DAT 13
+eleven DAT 1
+twelve DAT 0
+
+Program5: 
+
+            INP 
+            STA fifteen
+            INP 
+            SUB fifteen
+            BRZ eight
+            LDA twelve
+            OUT
+            HLT
+      eight LDA eleven
+            OUT 
+            HLT 
+     eleven DAT 1
+     twelve DAT 0
+
+    fifteen DAT (input)
+
+Program6: 
+
+       INP 
+       SUB nine
+       BRP six
+       LDA ten
+       OUT 
+       BRA eight
+   six LDA eleven
+       OUT
+ eight HLT
+  nine DAT 10
+   ten DAT 1
+eleven DAT 0
+
+Program7: 
+
+     INP 
+ one OUT 
+     SUB five
+     BRP one
+     HLT
+five DAT 1
+
